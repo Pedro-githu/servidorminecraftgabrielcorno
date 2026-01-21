@@ -1,2 +1,2 @@
-# servidorminecraftgabrielcorno
+# servidor
 gabrielcorno
